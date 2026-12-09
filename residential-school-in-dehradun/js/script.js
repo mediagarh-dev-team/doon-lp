@@ -216,14 +216,144 @@ setInterval(() => {
     { passive: true },
   );
 
+  // ── Captcha (canvas-based alphanumeric) ──────────────────────────────────
+  const CAPTCHA_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghjkmnpqrstuvwxyz23456789";
+  let captchaText = "";
+
+  function randInt(min, max) {
+    return Math.floor(Math.random() * (max - min + 1)) + min;
+  }
+
+  function randColor(minL, maxL) {
+    const h = randInt(0, 360);
+    const s = randInt(40, 80);
+    const l = randInt(minL, maxL);
+    return `hsl(${h},${s}%,${l}%)`;
+  }
+
+  function generateCaptcha() {
+    // Build a 6-char random string
+    let str = "";
+    for (let i = 0; i < 6; i++) {
+      str += CAPTCHA_CHARS[randInt(0, CAPTCHA_CHARS.length - 1)];
+    }
+    captchaText = str;
+
+    const canvas = document.getElementById("captchaCanvas");
+    if (!canvas) return;
+    const ctx = canvas.getContext("2d");
+    const W = canvas.width;
+    const H = canvas.height;
+
+    // Background gradient
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, "#eef0f8");
+    bg.addColorStop(1, "#dde0ef");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Noise dots
+    for (let i = 0; i < 80; i++) {
+      ctx.beginPath();
+      ctx.arc(randInt(0, W), randInt(0, H), randInt(1, 2), 0, Math.PI * 2);
+      ctx.fillStyle = randColor(50, 80);
+      ctx.globalAlpha = 0.35;
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+
+    // Noise lines
+    for (let i = 0; i < 5; i++) {
+      ctx.beginPath();
+      ctx.moveTo(randInt(0, W), randInt(0, H));
+      ctx.bezierCurveTo(
+        randInt(0, W), randInt(0, H),
+        randInt(0, W), randInt(0, H),
+        randInt(0, W), randInt(0, H)
+      );
+      ctx.strokeStyle = randColor(45, 75);
+      ctx.lineWidth = randInt(1, 2);
+      ctx.globalAlpha = 0.3;
+      ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+
+    // Draw each character with individual transform
+    const slotW = W / str.length;
+    for (let i = 0; i < str.length; i++) {
+      ctx.save();
+      const cx = slotW * i + slotW / 2;
+      const cy = H / 2;
+      ctx.translate(cx, cy);
+      ctx.rotate((randInt(-18, 18) * Math.PI) / 180);
+      ctx.scale(1, randInt(85, 115) / 100);
+
+      const size = randInt(20, 26);
+      const fonts = ["Arial", "Georgia", "Trebuchet MS", "Verdana", "Courier New"];
+      ctx.font = `${randInt(0, 1) ? "bold" : ""} ${size}px ${fonts[randInt(0, fonts.length - 1)]}`;
+      ctx.fillStyle = randColor(15, 45);
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+
+      // slight letter shadow for depth
+      ctx.shadowColor = "rgba(0,0,0,0.18)";
+      ctx.shadowOffsetX = 1;
+      ctx.shadowOffsetY = 1;
+      ctx.shadowBlur = 2;
+
+      ctx.fillText(str[i], 0, 0);
+      ctx.restore();
+    }
+
+    // Clear answer input and error
+    const inp = document.getElementById("captchaAnswer");
+    if (inp) { inp.value = ""; inp.classList.remove("is-invalid"); }
+    const err = document.getElementById("captchaError");
+    if (err) err.classList.add("d-none");
+  }
+
+  generateCaptcha();
+
+  const captchaRefreshBtn = document.getElementById("captchaRefresh");
+  if (captchaRefreshBtn) {
+    captchaRefreshBtn.addEventListener("click", generateCaptcha);
+  }
+
+  // ── Consent checkbox → enable / disable submit ───────────────────────────
+  const consentCheck = document.getElementById("consentCheck");
+  if (consentCheck) {
+    consentCheck.addEventListener("change", () => {
+      submitBtn.disabled = !consentCheck.checked;
+    });
+  }
+
+  // ── Form submit ───────────────────────────────────────────────────────────
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
 
+    // 1. Bootstrap field validation
     if (!form.checkValidity()) {
       form.classList.add("was-validated");
       return;
     }
 
+    // 2. Captcha validation
+    const captchaInput = document.getElementById("captchaAnswer");
+    const captchaErr = document.getElementById("captchaError");
+    const userAnswer = captchaInput ? captchaInput.value.trim() : "";
+
+    if (userAnswer.toLowerCase() !== captchaText.toLowerCase()) {
+      if (captchaInput) captchaInput.classList.add("is-invalid");
+      if (captchaErr) captchaErr.classList.remove("d-none");
+      captchaInput && captchaInput.focus();
+      generateCaptcha();
+      return;
+    }
+
+    if (captchaInput) captchaInput.classList.remove("is-invalid");
+    if (captchaErr) captchaErr.classList.add("d-none");
+
+    // 3. Submit
     responseDiv.className = "mt-3";
     responseDiv.textContent = "";
     submitBtn.disabled = true;
@@ -232,12 +362,14 @@ setInterval(() => {
 
     const fullName = document.getElementById("fullName").value.trim();
     const email = document.getElementById("email").value.trim();
+    const state = document.getElementById("state").value.trim();
     const city = document.getElementById("city").value.trim();
     const phone = document.getElementById("phone").value.trim();
     const selectedClass = document.getElementById("classSelect").value;
 
     sessionStorage.setItem("admissionName", fullName);
     sessionStorage.setItem("admissionEmail", email);
+    sessionStorage.setItem("admissionState", state);
     sessionStorage.setItem("admissionCity", city);
     sessionStorage.setItem("admissionPhone", "+91 " + phone);
     sessionStorage.setItem("admissionClass", selectedClass);
@@ -248,7 +380,7 @@ setInterval(() => {
 
     const urlParams = new URLSearchParams(window.location.search);
     const payload = {
-      form_id: 78,
+      form_id: 113,
       first_name: firstName,
       last_name: lastName,
       email: email,
@@ -259,35 +391,41 @@ setInterval(() => {
       landing_url: window.location.href,
       referrer_url: document.referrer || "",
       custom_fields: {
-        field_field_1794562713848_x6a0m: {
+        field_field_1796814572988_a318v: {
           label: "Name",
           type: "text",
           value: fullName,
           map_to: "first_name",
         },
-        field_field_1794566408672_ythdw: {
+        field_field_1796814642251_jz5on: {
           label: "Email Address",
           type: "email",
           value: email,
           map_to: "email",
         },
-        field_field_1794566485532_t8r0u: {
+        field_field_1796814668906_4t4bd: {
           label: "Phone Number",
           type: "phone",
           value: phone,
           map_to: "phone_number",
         },
-        field_field_1794569080889_14yil: {
+        field_field_1796814694143_tql0r: {
+          label: "State",
+          type: "india_state",
+          value: state,
+          map_to: "state",
+        },
+        field_field_1796814714514_zswbr: {
           label: "City",
           type: "india_city",
           value: city,
           map_to: "city",
         },
-        field_field_1794563297801_xo9qs: {
+        field_field_1796814932922_wcn30: {
           label: "Class Seeking Admission",
           type: "select",
           value: selectedClass,
-          map_to: "class",
+          map_to: "",
         },
       },
     };

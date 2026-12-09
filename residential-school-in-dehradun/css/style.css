@@ -6,13 +6,13 @@
   --bs-primary-rgb: 55, 30, 102;
   --bs-warning: var(--brand-yellow);
   --bs-warning-rgb: 253, 199, 2;
-  --bs-body-font-family: "Inter", sans-serif;
+  --bs-body-font-family: 'Inter', sans-serif;
   --bs-link-color: var(--brand-purple);
   --bs-link-hover-color: #24134a;
-  --card-img: url("../images/ListItem.webp");
+  --card-img: url('../images/ListItem.webp');
 }
 .font-rubik {
-  font-family: "Rubik", sans-serif;
+  font-family: 'Rubik', sans-serif;
 }
 h1,
 h2,
@@ -22,7 +22,7 @@ h5,
 h6,
 .navbar-brand,
 body {
-  font-family: "Besley", serif;
+  font-family: 'Besley', serif;
 }
 .learn,
 .faq,
@@ -264,7 +264,7 @@ body {
 }
 .learn-card::before {
   /* background image layer */
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   z-index: -2;
@@ -373,16 +373,11 @@ body {
 }
 .cta::after {
   /* readability overlay */
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   z-index: 1;
-  background: linear-gradient(
-    90deg,
-    rgba(0, 0, 0, 0.45) 0%,
-    rgba(0, 0, 0, 0.1) 55%,
-    transparent 100%
-  );
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.1) 55%, transparent 100%);
 }
 .cta-strip {
   position: absolute;
@@ -702,7 +697,7 @@ body {
 }
 .marquee::before,
 .marquee::after {
-  content: "";
+  content: '';
   position: absolute;
   top: 0;
   bottom: 0;
@@ -978,7 +973,7 @@ body {
   }
 
   .ms-line::after {
-    content: "";
+    content: '';
     position: absolute;
     top: 50%;
     right: -0.2rem;
@@ -1124,7 +1119,7 @@ body {
   max-width: 92%;
   font-size: 15.881px;
   line-height: 27.224px;
-  font-family: "Rubik";
+  font-family: 'Rubik';
 }
 .gx-overlay > .gx-btn {
   --bs-btn-hover-color: var(--brand-purple);
@@ -1156,26 +1151,16 @@ body {
   overflow: hidden;
   padding: clamp(1rem, 2.9vw, 2.6rem) clamp(1rem, 2.9vw, 2.6rem) 3.5rem;
   border-radius: 0.25rem;
-  background: linear-gradient(
-    160deg,
-    #5a35b4 0%,
-    var(--brand-purple) 60%,
-    #2a1650 100%
-  );
+  background: linear-gradient(160deg, #5a35b4 0%, var(--brand-purple) 60%, #2a1650 100%);
   color: #fff;
 }
 .grow-panel::before {
   /* glossy highlight */
-  content: "";
+  content: '';
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(
-    115deg,
-    rgba(235, 228, 255, 0.28) 0%,
-    rgba(160, 130, 255, 0.12) 30%,
-    transparent 55%
-  );
+  background: linear-gradient(115deg, rgba(235, 228, 255, 0.28) 0%, rgba(160, 130, 255, 0.12) 30%, transparent 55%);
   pointer-events: none;
 }
 .grow-cutout {
@@ -1511,4 +1496,92 @@ a {
 }
 .contact-heading {
   font-size: 18px;
+}
+
+/* ── Captcha ──────────────────────────────────────────────────────────────── */
+.captcha-wrap {
+  align-items: center;
+}
+
+.captcha-canvas-wrap {
+  position: relative;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+#captchaCanvas {
+  display: block;
+  border-radius: 0.6rem;
+  border: 1.5px solid #d0d3e3;
+  cursor: default;
+  user-select: none;
+}
+
+.captcha-refresh {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1.5px solid #c0c4d8;
+  background: #fff;
+  color: #6c5fa8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition:
+    background 0.18s,
+    color 0.18s,
+    transform 0.3s;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.captcha-refresh:hover {
+  background: #6c5fa8;
+  color: #fff;
+  border-color: #6c5fa8;
+  transform: rotate(180deg);
+}
+
+.enq-card .captcha-wrap .form-control {
+  border-radius: 0.75rem;
+}
+
+.enq-card .captcha-wrap .form-control.is-invalid {
+  border-color: #dc3545;
+  background-image: none;
+}
+
+/* ── Consent checkbox ─────────────────────────────────────────────────────── */
+.enq-card .form-check-input {
+  width: 1rem;
+  height: 1rem;
+  margin-top: 0.18em;
+  cursor: pointer;
+  border-color: #9a95ad;
+  flex-shrink: 0;
+}
+
+.enq-card .form-check-input:checked {
+  background-color: #371e66;
+  border-color: #371e66;
+}
+
+.enq-card .form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(55, 30, 102, 0.2);
+}
+
+.enq-card .form-check-label {
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+/* Disabled submit state */
+.enq-submit:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
