@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You - Doon International School</title>
+    <link rel="icon" type="image/webp" href="/images/favicon.webp" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Golos+Text:wght@400..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-NT9NPS9S"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
+
+    <style>
+      :root {
+        --container-width: 1320px;
+        --font-primary: "Gabarito", sans-serif;
+        --font-secondary: "Golos Text", sans-serif;
+
+        --color-amber: #f2a93b;
+        --color-red: #a92b25;
+        --color-charcoal: #3a3f45;
+        --color-purple-dark: #371e66;
+        --color-abcd-sec: #fbfbfb;
+        --purple-deep: #2f1958;
+        --purple-dark: #3b2063;
+        --purple-active: #401b68;
+        --red: #e63946;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: var(--font-secondary);
+        background-color: var(--color-abcd-sec);
+        color: var(--color-charcoal);
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+
+      /* Header */
+      .ty-header {
+        background-color: var(--color-purple-dark);
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .ty-header .logo-img {
+        max-height: 150px;
+        width: auto;
+        display: block;
+      }
+
+      /* Main */
+      .ty-main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 50px 20px;
+      }
+
+      /* Card */
+      .ty-card {
+        background: #ffffff;
+        border-radius: 24px;
+        box-shadow: 0 15px 40px rgba(55, 30, 102, 0.06);
+        max-width: 620px;
+        width: 100%;
+        padding: 50px 40px;
+        text-align: center;
+        border: 1px solid rgba(205, 205, 205, 0.3);
+      }
+
+      .ty-icon-circle {
+        width: 64px;
+        height: 64px;
+        background: linear-gradient(135deg, var(--color-amber), var(--red));
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #ffffff;
+        font-size: 1.6rem;
+        margin-bottom: 24px;
+        box-shadow: 0 8px 20px rgba(230, 57, 70, 0.25);
+      }
+
+      .ty-badge {
+        display: inline-block;
+        background-color: #fde8ea;
+        color: var(--red);
+        font-family: var(--font-secondary);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        padding: 6px 16px;
+        border-radius: 50px;
+        margin-bottom: 20px;
+      }
+
+      .ty-title {
+        font-family: var(--font-primary);
+        font-size: 2.35rem;
+        font-weight: 800;
+        color: var(--purple-deep);
+        margin-bottom: 18px;
+        line-height: 1.25;
+      }
+
+      .ty-description {
+        font-size: 0.98rem;
+        color: #555555;
+        line-height: 1.65;
+        margin-bottom: 30px;
+      }
+      .ty-description strong {
+        color: var(--color-purple-dark);
+      }
+
+      /* Submitted details (hidden when no data) */
+      .submitted-details[hidden],
+      .detail-row[hidden] {
+        display: none !important;
+      }
+      .submitted-details {
+        margin-top: 10px;
+        text-align: left;
+      }
+      .detail-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 0.92rem;
+      }
+      .detail-row span {
+        color: #777;
+      }
+      .detail-row strong {
+        color: var(--color-purple-dark);
+        word-break: break-word;
+        text-align: right;
+      }
+
+      /* Footer */
+      .ty-footer {
+        background-color: #ffffff;
+        border-top: 1px solid #eef0f2;
+        padding: 16px 0;
+        text-align: center;
+        font-size: 0.82rem;
+        color: #777777;
+      }
+
+      @media (max-width: 576px) {
+        .ty-card {
+          padding: 35px 22px;
+          border-radius: 18px;
+        }
+        .ty-title {
+          font-size: 1.85rem;
+        }
+        .ty-description {
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="ty-header">
+      <div class="container d-flex justify-content-center">
+        <a href="/">
+          <img
+            src="/images/Frame2.webp"
+            alt="Doon International School Logo"
+            class="logo-img"
+          />
+        </a>
+      </div>
+    </header>
+
+    <!-- Main -->
+    <main class="ty-main">
+      <div class="ty-card">
+        <div class="ty-icon-circle">
+          <i class="fa-solid fa-check"></i>
+        </div>
+
+        <div>
+          <span class="ty-badge">Enquiry Received</span>
+        </div>
+
+        <h1 class="ty-title">Thank You for Reaching Out!</h1>
+
+        <p class="ty-description">
+          We've received your enquiry and a member of our admissions team will
+          be in touch with you within <strong>24–48 hours</strong>. We look
+          forward to welcoming you to the
+          <strong>Doon International School</strong> family.
+        </p>
+
+        <!-- User Submitted Details (shows only if data exists) -->
+        <div class="submitted-details" id="submittedDetails" hidden>
+          <div class="detail-row" id="nameRow" hidden>
+            <span>Name</span>
+            <strong id="thankyouName"></strong>
+          </div>
+
+          <div class="detail-row" id="emailRow" hidden>
+            <span>Email Address</span>
+            <strong id="thankyouEmail"></strong>
+          </div>
+
+          <div class="detail-row" id="phoneRow" hidden>
+            <span>Mobile Number</span>
+            <strong id="thankyouPhone"></strong>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <!--<footer class="ty-footer">-->
+    <!--  <div class="container">Design and Developed By Mediagarh</div>-->
+    <!--</footer>-->
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        function getItem(key) {
+          try {
+            return sessionStorage.getItem(key) || "";
+          } catch (e) {
+            return "";
+          }
+        }
+
+        var name = getItem("admissionName");
+        var email = getItem("admissionEmail");
+        var phone = getItem("admissionPhone");
+
+        var detailsSection = document.getElementById("submittedDetails");
+        var hasData = false;
+
+        if (name.trim()) {
+          document.getElementById("thankyouName").textContent = name;
+          document.getElementById("nameRow").hidden = false;
+          hasData = true;
+        }
+
+        if (email.trim()) {
+          document.getElementById("thankyouEmail").textContent = email;
+          document.getElementById("emailRow").hidden = false;
+          hasData = true;
+        }
+
+        if (phone.trim()) {
+          document.getElementById("thankyouPhone").textContent = phone;
+          document.getElementById("phoneRow").hidden = false;
+          hasData = true;
+        }
+
+        // Show the whole section only if at least one detail exists
+        detailsSection.hidden = !hasData;
+
+        // Clear stored data
+        try {
+          sessionStorage.removeItem("admissionName");
+          sessionStorage.removeItem("admissionEmail");
+          sessionStorage.removeItem("admissionPhone");
+          sessionStorage.removeItem("admissionClass");
+        } catch (e) {}
+      });
+    </script>
+  </body>
+</html>

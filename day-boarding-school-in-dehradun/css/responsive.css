@@ -1,0 +1,959 @@
+@media (max-width: 746px) {
+  .wpc-section,
+  .adm,
+  .tst,
+  .faq-section,
+  .sac {
+    padding: 54px 16px;
+  }
+  .cta {
+    padding: 24px 0;
+  }
+  .cta__card {
+    padding: 30px;
+  }
+  .gal-frame {
+    height: 295px;
+  }
+  .gal-title {
+    max-width: 95%;
+  }
+  .gap-36 {
+    gap: 36px;
+  }
+  .gap-30 {
+    gap: 30px;
+  }
+  .gap-20 {
+    gap: 20px;
+  }
+  .hero-stat + .hero-stat {
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+    padding-left: 20px;
+  }
+  .hero-logos img {
+    height: 120px;
+  }
+  .hero-pill {
+    padding: 12px;
+    gap: 8px;
+    font-size: 12px;
+  }
+  .hero-title {
+    font-size: 48px;
+    line-height: 54px;
+  }
+  .trn-text {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .wpc-title,
+  .adm__title,
+  .trn-title,
+  .gal-title,
+  .head__title,
+  .acd-mobile-head .wpc-title,
+  .cta__title {
+    font-size: 34px;
+    line-height: 40px;
+  }
+  .cta__btn {
+    padding: 0 20px;
+    border-radius: 14px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+  .hero-text,
+  .trn-feature strong {
+    font-size: 18px;
+    line-height: 20px;
+  }
+  .hero-card-divider {
+    border: 0;
+  }
+  .info-marquee {
+    --marquee-gap: 28px;
+    padding: 20px 0;
+  }
+  .trn-route-title,
+  .adm__note {
+    font-size: 20px;
+    line-height: 24px;
+  }
+  /* ---------- WPC MOBILE CARDS (below md) ---------- */
+  .wpc-mobile-cards {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 24px;
+  }
+
+  .wpc-mcard {
+    border-radius: 16px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(55, 30, 102, 0.08);
+  }
+
+  .wpc-mcard-img {
+    width: 100%;
+    aspect-ratio: 2/1;
+    overflow: hidden;
+  }
+
+  .wpc-mcard-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .wpc-mcard-body {
+    padding: 14px 16px 18px;
+    background: #f5f1fb;
+  }
+
+  .wpc-mcard-title {
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 22px;
+    color: var(--color-purple-dark);
+    margin: 0 0 6px;
+  }
+
+  .wpc-mcard-text {
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--color-charcoal);
+    margin: 0;
+  }
+  .trn-feature {
+    padding: 24px 16px;
+  }
+  .cta-foot {
+    padding: 24px;
+  }
+  .cta-foot p {
+    font-size: 14px;
+    line-height: 20px;
+  }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 991.98px) {
+  .gal-section {
+    padding: 56px 0;
+  }
+  .gal-text {
+    max-width: none;
+    min-height: 0;
+  }
+  .gal-frame {
+    aspect-ratio: 16 / 10;
+  }
+}
+@media (max-width: 575.98px) {
+  .gal-section {
+    padding: 44px 0;
+  }
+  .gal-label {
+    padding: 10px 18px;
+    font-size: 0.95rem;
+  }
+  .gal-frame {
+    aspect-ratio: 4 / 3;
+  }
+  .gal-controls {
+    margin-top: 14px;
+  }
+  .gal-arrow {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 991.98px) {
+  .trn-section {
+    padding: 56px 0;
+  }
+  .trn-text {
+    margin-bottom: 24px;
+  }
+}
+@media (max-width: 575.98px) {
+  .trn-section {
+    padding: 44px 0;
+  }
+  .trn-intro {
+    padding: 24px 20px;
+  }
+  .trn-route {
+    --trn-marker: 28px;
+    --trn-stem: 20px;
+    --trn-campus: 30px;
+    --trn-node: 18px;
+  }
+  .trn-route-inner {
+    padding: 22px 14px 20px;
+  }
+
+  .trn-stop-label {
+    font-size: 0.68rem;
+  }
+}
+
+/* ---------- WPC mobile cards: 1 col on very small screens ---------- */
+@media (max-width: 420px) {
+  .wpc-mobile-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- ACADEMICS MOBILE ---------- */
+@media (max-width: 991.98px) {
+  .acd-mobile-wrap {
+    padding: 40px 0 32px;
+  }
+  .acd-mobile-head {
+    padding: 0 20px 28px;
+  }
+  .acd-mobile-head .acd-desc {
+    font-size: 15px;
+    line-height: 24px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .acd-mobile-wrap {
+    padding: 32px 0 28px;
+  }
+  .acd-mobile-head {
+    padding: 0 16px 24px;
+  }
+  /* card slightly narrower with peek of next card */
+  .acd-mob-card {
+    flex: 0 0 calc(100% - 32px);
+    margin: 0 20px;
+  }
+  .acd-mob-card-text {
+    font-size: 14px;
+    line-height: 21px;
+  }
+  .acd-mob-pill {
+    font-size: 13px;
+    padding: 4px 12px;
+  }
+}
+
+/* ============================================================
+   ADMISSION STEPS — MOBILE LAYOUT  (below lg / 991.98px)
+   ============================================================ */
+@media (max-width: 991.98px) {
+  /* switch from 4-col grid to vertical stack */
+  .steps {
+    grid-template-columns: 1fr;
+    padding: 0;
+    gap: 14px;
+  }
+
+  /* reset desktop pseudo-shadow strips */
+  .step::before,
+  .step:last-child::after {
+    display: none;
+  }
+
+  /* card: horizontal row — badge | content */
+  .step {
+    --mob-badge: 52px;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(55, 30, 102, 0.07);
+    min-height: unset;
+    text-align: left;
+    /* active / hover colour switch */
+    transition:
+      background-color 0.3s ease,
+      box-shadow 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  /* all steps: inactive state */
+  .step:nth-child(1) {
+    --mob-c: var(--color-purple-dark);
+  }
+  .step:nth-child(2) {
+    --mob-c: var(--color-purple-dark);
+  }
+  .step:nth-child(3) {
+    --mob-c: var(--color-purple-dark);
+  }
+  .step:nth-child(4) {
+    --mob-c: var(--color-purple-dark);
+  }
+
+  /* hover / focus / active-step: yellow bg on card */
+  .step:hover,
+  .step:focus-within,
+  .step.is-mob-active {
+    background-color: var(--color-gold);
+    box-shadow: 0 6px 22px rgba(55, 30, 102, 0.14);
+    transform: translateY(-3px);
+  }
+
+  /* ---------- number badge: full circle ---------- */
+  /* hide the desktop half-ring */
+  .step__num {
+    position: static;
+    left: unset;
+    top: unset;
+    width: var(--mob-badge);
+    height: var(--mob-badge);
+    border: none;
+    border-radius: 50%;
+    background: var(--color-purple-dark);
+    color: #fff !important;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    white-space: nowrap;
+    transform: none !important; /* block desktop scale override */
+    transform-origin: center;
+    transition:
+      background-color 0.3s ease,
+      transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  /* on hover/active: badge turns gold */
+  .step:hover .step__num,
+  .step:focus-within .step__num,
+  .step.is-mob-active .step__num {
+    background: var(
+      --color-purple-dark
+    ); /* keep dark so it pops on gold card */
+    transform: scale(1.1) !important;
+  }
+
+  /* ---------- icon: hide on mobile (badge replaces it) ---------- */
+  .step__icon {
+    display: none;
+  }
+
+  /* ---------- text block ---------- */
+  .step > div {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 4px !important;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .step__title {
+    font-size: 18px;
+    line-height: 24px;
+    text-align: left !important;
+  }
+
+  .step__text {
+    font-size: 14px;
+    line-height: 21px;
+    text-align: left !important;
+    color: #5a5a72;
+    transition: color 0.3s ease;
+  }
+
+  /* text colour when card goes gold */
+  .step:hover .step__text,
+  .step:focus-within .step__text,
+  .step.is-mob-active .step__text {
+    color: var(--color-purple-dark);
+  }
+
+  .step__title {
+    text-align: left !important;
+  }
+
+  /* ---------- entrance animation states ---------- */
+  /* JS adds .adm-mob-anim to section to enable these */
+  .adm-mob-anim .step {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  .adm-mob-anim .step.mob-in {
+    opacity: 1;
+    transform: translateY(0);
+    transition:
+      opacity 0.55s ease calc(var(--d, 0) * 1s),
+      transform 0.55s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--d, 0) * 1s),
+      background-color 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .step {
+    padding: 16px 16px;
+    gap: 14px;
+  }
+  .step__title {
+    font-size: 17px;
+  }
+}
+
+/* ======================================================
+   RESPONSIVE
+   ====================================================== */
+@media (max-width: 1199.98px) {
+  .sac__title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+/* tablet + mobile: 2-column masonry grid (cols ko display:contents se flatten) */
+@media (max-width: 991.98px) {
+  .sac {
+    padding: 56px 0 64px;
+  }
+  .sac__sub {
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .gcap {
+    margin-top: 0;
+    margin-bottom: 16px;
+  }
+  .gcap__name {
+    font-size: 18px;
+  }
+
+  .gdeco {
+    display: none;
+  }
+
+  .gnav {
+    --bs-nav-link-padding-x: 16px;
+    --bs-nav-link-padding-y: 7px;
+    --bs-nav-link-font-size: 13px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .sac__title {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sac * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ============================================================
+   TESTIMONIALS — MOBILE CAROUSEL  (below md / 767.98px)
+   ============================================================ */
+@media (max-width: 767.98px) {
+  /* outer wrapper clips the overflow so next card peeks */
+  .tst-carousel {
+    position: relative;
+    overflow: hidden;
+    /* negative margin so cards bleed to section edges, giving peek effect */
+    margin-inline: -20px;
+    padding-bottom: 4px; /* shadow room */
+  }
+
+  /* sliding track */
+  .tst-track {
+    display: flex;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    will-change: transform;
+  }
+
+  /* each slide: full card + side padding so next card peeks */
+  .tst-slide {
+    flex: 0 0 100%; /* 88% = card, 12% = peek of next */
+    padding: 0 24px;
+    box-sizing: border-box;
+  }
+
+  /* vcard fills its slide completely, fixed height for portrait feel */
+  .tst-slide .vcard {
+    width: 100%;
+    height: clamp(320px, 72vw, 420px);
+    border-radius: 16px;
+    /* all cards visible by default — no opacity:0 entrance that fights active/inactive states */
+    opacity: 0.72;
+    transform: scale(0.96);
+    transition:
+      opacity 0.4s ease,
+      transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.4s ease;
+  }
+
+  /* active slide: full opacity, lifted shadow */
+  .tst-slide.is-active .vcard {
+    opacity: 1;
+    transform: scale(1);
+    box-shadow: 0 16px 40px rgba(55, 30, 102, 0.22);
+  }
+
+  /* ---------- controls row ---------- */
+  .tst-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 20px;
+    padding-inline: 20px;
+  }
+
+  /* arrows */
+  .tst-arrow {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1.5px solid var(--color-purple-dark);
+    background: transparent;
+    color: var(--color-purple-dark);
+    font-size: 1rem;
+    display: grid;
+    place-items: center;
+    transition:
+      background 0.25s ease,
+      color 0.25s ease,
+      transform 0.25s ease;
+    flex-shrink: 0;
+  }
+  .tst-arrow:hover,
+  .tst-arrow:focus-visible {
+    background: var(--color-purple-dark);
+    color: #fff;
+    transform: scale(1.08);
+  }
+  .tst-arrow:focus-visible {
+    outline: 3px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+
+  /* dots */
+  .tst-dots {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .tst-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: 0;
+    padding: 0;
+    background: rgba(55, 30, 102, 0.22);
+    transition:
+      background 0.3s ease,
+      transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+      width 0.3s ease;
+  }
+  .tst-dot.active {
+    background: var(--color-purple-dark);
+    transform: scale(1.35);
+    width: 22px;
+    border-radius: 4px;
+  }
+}
+
+/* very small screens: full-width card, no peek */
+@media (max-width: 400px) {
+  .tst-slide {
+    flex: 0 0 96%;
+  }
+}
+/* =========================================================
+   SAC — MOBILE LAYOUT (< 992px)  uses .gi-* named classes
+   ========================================================= */
+@media (max-width: 991.98px) {
+  /* 2-col grid: gcols collapse, gi figures become direct grid children */
+  .gal {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-flow: dense;
+    gap: 10px;
+    width: 100%;
+    margin-top: 1.5rem;
+  }
+
+  .gal .gcol {
+    display: contents;
+  }
+
+  /* all gi cards: always visible, reset desktop fixed sizes */
+  .gi {
+    width: auto !important;
+    min-width: 0;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* --- SPORTS --- */
+  .gi-cricket {
+    grid-column: 1 / -1;
+    height: 210px;
+    order: 1;
+  }
+  .gi-horse {
+    grid-column: span 1;
+    height: 160px;
+    order: 2;
+  }
+  .gi-football {
+    grid-column: span 1;
+    height: 160px;
+    order: 3;
+  }
+  .gi-swimming {
+    grid-column: span 1;
+    height: 160px;
+    order: 4;
+  }
+  .gi-basketball {
+    grid-column: span 1;
+    height: 160px;
+    order: 5;
+  }
+  .gi-skating {
+    grid-column: span 1;
+    height: 160px;
+    order: 6;
+  }
+  .gi-tennis {
+    grid-column: span 1;
+    height: 160px;
+    order: 7;
+  }
+  .gi-volleyball {
+    grid-column: 1 / -1;
+    height: 180px;
+    order: 8;
+  }
+
+  /* --- ARTS --- */
+  .gi-dance {
+    grid-column: 1 / -1;
+    height: 210px;
+    order: 1;
+  }
+  .gi-music {
+    grid-column: span 1;
+    height: 160px;
+    order: 2;
+  }
+  .gi-art {
+    grid-column: span 1;
+    height: 160px;
+    order: 3;
+  }
+  .gi-drama {
+    grid-column: 1 / -1;
+    height: 180px;
+    order: 4;
+  }
+
+  /* --- BEYOND THE CLASSROOM --- */
+  .gi-robotics {
+    grid-column: 1 / -1;
+    height: 210px;
+    order: 1;
+  }
+  .gi-riverside {
+    grid-column: span 1;
+    height: 160px;
+    order: 2;
+  }
+  .gi-tedx {
+    grid-column: span 1;
+    height: 160px;
+    order: 3;
+  }
+  .gi-events {
+    grid-column: 1 / -1;
+    height: 180px;
+    order: 4;
+  }
+}
+/* =========================================================
+         DESKTOP MASONRY LAYOUTS (>= 992px)
+         ========================================================= */
+@media (min-width: 992px) {
+  .gal {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 26px;
+    margin-top: 2rem;
+    position: relative;
+  }
+
+  .gcol {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+  /* --- SPORTS TAB LAYOUT --- */
+  .gcol--sports-1 {
+    margin-top: 162px;
+    gap: 25px;
+  }
+  .gi-skating {
+    width: 132px;
+    height: 169px;
+  }
+  .gcol--sports-1 .gdeco--p {
+    position: absolute;
+    bottom: -30px;
+    left: 0;
+    width: 21px;
+    height: 21px;
+  }
+  .gcol--sports-1 .gdeco--lav {
+    position: absolute;
+    bottom: -60px;
+    right: 0;
+    width: 46px;
+    height: 46px;
+  }
+
+  .gcol--sports-2 {
+    margin-top: 58px;
+    gap: 32px;
+  }
+  .gi-horse {
+    width: 208px;
+    height: 277px;
+  }
+  .gi-swimming {
+    width: 208px;
+    height: 125px;
+  }
+
+  .gcol--sports-3 {
+    margin-top: 127px;
+  }
+  .gi-cricket {
+    width: 300px;
+    height: 342px;
+  }
+
+  .gcol--sports-4 {
+    margin-top: 0px;
+    gap: 37px;
+  }
+  .gi-football {
+    width: 187px;
+    height: 169px;
+  }
+  .gi-basketball {
+    width: 249px;
+    height: 259px;
+  }
+  .gcol--sports-4 .gdeco--y {
+    position: absolute;
+    right: -35px;
+    top: 100px;
+    width: 30px;
+    height: 30px;
+  }
+
+  .gcol--sports-5 {
+    margin-top: 139px;
+    gap: 35px;
+  }
+  .gi-tennis {
+    width: 178px;
+    height: 219px;
+  }
+  .gi-volleyball {
+    width: 178px;
+    height: 104px;
+  }
+
+  /* --- ARTS TAB LAYOUT --- */
+  .gcol--arts-1 {
+    margin-top: 50px;
+  }
+  .gi-dance {
+    width: 208px;
+    height: 277px;
+  }
+  .gcol--arts-1 .gdeco--p {
+    position: absolute;
+    bottom: -45px;
+    left: -35px;
+    width: 21px;
+    height: 21px;
+  }
+
+  .gcol--arts-2 {
+    margin-top: 0px;
+  }
+  .gi-music {
+    width: 208px;
+    height: 277px;
+  }
+  .gcol--arts-2 .gdeco--lav {
+    position: absolute;
+    bottom: -55px;
+    left: 0;
+    width: 47px;
+    height: 47px;
+  }
+
+  .gcol--arts-3 {
+    margin-top: 80px;
+  }
+  .gi-art {
+    width: 240px;
+    height: 280px;
+  }
+
+  .gcol--arts-4 {
+    margin-top: 30px;
+  }
+  .gi-drama {
+    width: 210px;
+    height: 270px;
+  }
+  .gcol--arts-4 .gdeco--y {
+    position: absolute;
+    bottom: -40px;
+    left: 0;
+    width: 32px;
+    height: 32px;
+  }
+
+  /* --- BEYOND THE CLASSROOM TAB LAYOUT --- */
+  .gcol--beyond-1 {
+    margin-top: 50px;
+  }
+  .gi-robotics {
+    width: 210px;
+    height: 270px;
+  }
+  .gcol--beyond-1 .gdeco--p {
+    position: absolute;
+    bottom: -45px;
+    left: -35px;
+    width: 21px;
+    height: 21px;
+  }
+
+  .gcol--beyond-2 {
+    margin-top: 0px;
+  }
+  .gi-riverside {
+    width: 208px;
+    height: 277px;
+  }
+  .gcol--beyond-2 .gdeco--lav {
+    position: absolute;
+    bottom: -55px;
+    left: 0;
+    width: 47px;
+    height: 47px;
+  }
+
+  .gcol--beyond-3 {
+    margin-top: 80px;
+  }
+  .gi-tedx {
+    width: 240px;
+    height: 280px;
+  }
+
+  .gcol--beyond-4 {
+    margin-top: 30px;
+  }
+  .gi-events {
+    width: 210px;
+    height: 270px;
+  }
+  .gcol--beyond-4 .gdeco--y {
+    position: absolute;
+    bottom: -40px;
+    left: 0;
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* ============================================================
+   GLOBAL HORIZONTAL OVERFLOW FIX
+   ============================================================ */
+
+/* 1. Clamp every direct section / wrapper so nothing bleeds past viewport */
+@media (max-width: 991.98px) {
+  /* vcard: fixed 420px → fluid on mobile */
+  .vcard {
+    width: 100%;
+    height: clamp(280px, 70vw, 420px);
+  }
+
+  /* desktop tgrid: ensure it stays hidden (extra guard) */
+  .tgrid {
+    display: none !important;
+  }
+
+  /* desktop wpc-panels: belt-and-braces hidden */
+  .wpc-panels {
+    display: none !important;
+  }
+
+  /* collage gal: clip any overflowing desktop width */
+  .gal {
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  /* steps: remove left padding that makes badge stick out */
+  .steps {
+    padding-left: 0;
+    overflow: hidden;
+  }
+
+  /* step badge: pull it in so it doesn't bleed left */
+  .step__num {
+    left: 0;
+  }
+
+  /* testimonial section: clip only X to stop the -20px negative-margin bleed
+     from causing a horizontal scrollbar. overflow-y stays visible so shadows show. */
+  .tst {
+    overflow-x: clip; /* clip = does not create scroll, unlike hidden */
+  }
+
+  /* sac section collage wrapper: clip at pane level breaks the sliding grid,
+     instead clip at the sac section level only */
+  .sac {
+    overflow-x: hidden;
+  }
+
+  /* hero section overflow guard */
+  .hero {
+    overflow-x: hidden;
+  }
+
+  /* transport route rail */
+  .trn-route {
+    overflow: hidden;
+  }
+}
